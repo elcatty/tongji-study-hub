@@ -1,5 +1,5 @@
 // 同济学习中心 · 入口站
-import { SITE, PROJECTS, ROUTES, NAV } from './data.js';
+import { SITE, PROJECTS, ROUTES, NAV } from './data.js?v=20261223-1';
 import { Store } from './store.js';
 import { icon, esc, toast } from './ui.js';
 import { PALETTES, PALETTE_MAP, DEFAULT_PALETTE } from './themes.js';
@@ -78,7 +78,7 @@ function renderHome() {
   </section>
   <section class="fact-strip" aria-label="站点数据">
     <div class="fact"><div class="fact__label">${icon('book', 14)} 复习站</div><div class="fact__value">${PROJECTS.filter((p) => p.category === '复习站').length}</div><div class="fact__sub">线代 / 高数 / 大物 B / 化学 / 跨文化</div></div>
-    <div class="fact"><div class="fact__label">${icon('target', 14)} 题库总量</div><div class="fact__value">460+</div><div class="fact__sub">线代 218 + 高数 60 + 大物 186</div></div>
+    <div class="fact"><div class="fact__label">${icon('target', 14)} 题库总量</div><div class="fact__value">490+</div><div class="fact__sub">线代 251 + 高数 60 + 大物 186</div></div>
     <div class="fact"><div class="fact__label">${icon('file', 14)} 模拟卷</div><div class="fact__value">9</div><div class="fact__sub">线代 3 + 高数 3 + 大物 3</div></div>
     <div class="fact"><div class="fact__label">${icon('clock', 14)} 更新</div><div class="fact__value">${esc(SITE.updatedAt)}</div><div class="fact__sub">持续补充内容</div></div>
   </section>

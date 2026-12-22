@@ -21,7 +21,7 @@ export const PROJECTS = [
     url: 'https://elcatty.github.io/tongji-linear-algebra-review/',
     repo: 'https://github.com/elcatty/tongji-linear-algebra-review',
     desc: '按同济《工程数学 线性代数》六章整理的全书知识点、原书习题、自编题与三套总复习题。',
-    tags: ['9 章', '218 题', '总复习题一/二/三', '错题本'],
+    tags: ['9 章', '251 题', '总复习题一/二/三', '错题本'],
     for: '期末复习、课后刷题、考前冲刺',
     accent: 'linear',
   },
