@@ -62,7 +62,7 @@ function renderHome() {
       <h1 class="hero__title">${esc(SITE.heroTitle)}<br><em>${esc(SITE.heroAccent)}</em>。</h1>
       <p class="hero__lead">${esc(SITE.description)}</p>
       <div class="hero__actions"><a class="btn btn--accent btn--lg" href="#/projects">${icon('layers', 17)} 浏览全部项目</a><a class="btn btn--ghost btn--lg" href="#/routes">${icon('route', 17)} 看学习路线</a><a class="btn btn--soft btn--lg" href="${esc(SITE.repoUrl)}" target="_blank" rel="noopener">${icon('github', 17)} GitHub 仓库</a></div>
-      <div class="hero__meta"><span>${icon('checkCircle', 14)} ${PROJECTS.length} 个项目 · 4 个复习站</span><span>${icon('checkCircle', 14)} 每个站点独立运行</span><span>${icon('checkCircle', 14)} 从任一站点都能回到这里</span></div>
+      <div class="hero__meta"><span>${icon('checkCircle', 14)} ${PROJECTS.length} 个项目 · ${PROJECTS.filter((p) => p.category === '复习站').length} 个复习站</span><span>${icon('checkCircle', 14)} 每个站点独立运行</span><span>${icon('checkCircle', 14)} 从任一站点都能回到这里</span></div>
     </div>
     <div class="dossier" aria-label="学习中心概览">
       <div class="dossier__sheet">
