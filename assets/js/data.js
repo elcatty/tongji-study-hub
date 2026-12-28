@@ -74,7 +74,7 @@ export const PROJECTS = [
     id: 'p-icc-oral', name: '跨文化交际 · 口试练习', short: '口试练习', category: '复习站', status: '已上线',
     url: 'https://elcatty.github.io/tongji-icc-oral-review/',
     repo: 'https://github.com/elcatty/tongji-icc-oral-review',
-    desc: '跨文化交际口试专项：教材课后 Discussion 与 Case Study 34 个话题，随机抽题、10 分钟计时、思路要点、示范回答与自评。',
+    desc: '跨文化交际口试专项：教材课后 Discussion 与 Case Study 34 个话题，每道题附 2 篇双人对话示例（约 5–6 分钟），支持随机抽题、计时、要点、示范回答与自评。',
     tags: ['34 话题', 'Discussion', 'Case Study', '计时'],
     for: '跨文化交际口试',
     accent: 'icc',

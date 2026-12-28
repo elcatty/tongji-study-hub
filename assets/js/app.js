@@ -1,5 +1,5 @@
 // 同济学习中心 · 入口站
-import { SITE, PROJECTS, ROUTES, NAV } from './data.js?v=20261227-1';
+import { SITE, PROJECTS, ROUTES, NAV } from './data.js?v=20261228-1';
 import { Store } from './store.js';
 import { icon, esc, toast } from './ui.js';
 import { PALETTES, PALETTE_MAP, DEFAULT_PALETTE } from './themes.js';
